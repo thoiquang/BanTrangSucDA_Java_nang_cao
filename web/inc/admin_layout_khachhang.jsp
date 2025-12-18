@@ -1,0 +1,10 @@
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+
+<div id="layoutSidenav">
+    <c:import url="/inc/admin_menu_trai.jsp" />
+    <div id="layoutSidenav_content">
+        <main><c:import url="/inc/admin_noidung_khachhang.jsp" /></main>
+        <footer class="py-4 bg-light mt-auto ps-4"><div class="text-muted small">Copyright &copy; Trang Sức HQ 2025</div></footer>
+    </div>
+</div>
